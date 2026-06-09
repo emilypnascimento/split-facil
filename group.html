@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupo — Split Fácil</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="group">
+  <div class="container">
+
+    <div class="header">
+ 
+      <h1 id="group-title">Carregando...</h1>
+      <p id="group-id-display" style="color:var(--muted);font-size:13px;"></p>
+    </div>
+
+    <!-- Participants -->
+    <div class="card">
+      <p class="card-title">👥 Participantes</p>
+      <div id="participant-list" class="participant-list">
+        <p class="empty-state">Nenhum participante ainda.</p>
+      </div>
+      <div class="input-row">
+        <input
+          id="participant-name"
+          class="input"
+          type="text"
+          placeholder="Nome do participante"
+          maxlength="30"
+        />
+        <button id="btn-add-participant" class="btn btn-primary btn-small">
+          Adicionar
+        </button>
+      </div>
+    </div>
+
+    <!-- Items -->
+    <div class="card">
+      <p class="card-title">🛒 Itens</p>
+      <div id="item-list" class="item-list">
+        <p class="empty-state">Nenhum item ainda.</p>
+      </div>
+
+      <!-- Add item form -->
+      <hr class="divider" />
+      <p class="card-title">Adicionar item</p>
+      <input
+        id="item-desc"
+        class="input"
+        type="text"
+        placeholder="Descrição (ex: Pizza)"
+        maxlength="40"
+        style="margin-bottom:8px;"
+      />
+      <div class="input-row">
+        <input
+          id="item-value"
+          class="input"
+          type="number"
+          placeholder="Valor (R$)"
+          min="0"
+          step="0.01"
+        />
+        <button id="btn-add-item" class="btn btn-primary btn-small">
+          Adicionar
+        </button>
+      </div>
+      <p style="font-size:12px;color:var(--muted);margin-top:4px;">
+        Por padrão, todos os participantes são marcados. Clique nos nomes para ajustar.
+      </p>
+    </div>
+
+    <!-- Total -->
+    <div class="total-bar">
+      <span>Total da conta</span>
+      <span id="total-value">R$ 0,00</span>
+    </div>
+
+    <!-- Go to summary -->
+    <button id="btn-summary" class="btn btn-success">
+      Ver resumo da divisão →
+    </button>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

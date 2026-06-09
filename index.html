@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Split Fácil</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="index">
+  <div class="container">
+
+    <div class="header">
+      <h1>Split Fácil</h1>
+      <p>Divida contas sem complicação</p>
+    </div>
+
+    <!-- Create group -->
+    <div class="card">
+      <p class="card-title">Criar novo grupo</p>
+      <div class="input-row">
+        <input
+          id="group-name"
+          class="input"
+          type="text"
+          placeholder="Nome do grupo (ex: Jantar da turma)"
+          maxlength="40"
+        />
+      </div>
+      <button id="btn-create" class="btn btn-primary">
+        ＋ Criar grupo
+      </button>
+    </div>
+
+    <!-- Join group -->
+    <div class="card">
+      <p class="card-title">Entrar em um grupo</p>
+      <div class="input-row">
+        <input
+          id="join-link"
+          class="input"
+          type="text"
+          placeholder="Cole o link ou o código do grupo"
+        />
+      </div>
+      <button id="btn-join" class="btn btn-ghost">
+        Entrar no grupo
+      </button>
+    </div>
+
+    <!-- How it works -->
+    <div class="card">
+      <p class="card-title">Como funciona</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-icon">🧑‍🤝‍🧑</div>
+          <div class="step-text">Crie o grupo e adicione participantes</div>
+        </div>
+        <div class="step">
+          <div class="step-icon">🛒</div>
+          <div class="step-text">Adicione os itens e quem consumiu cada um</div>
+        </div>
+        <div class="step">
+          <div class="step-icon">📤</div>
+          <div class="step-text">Compartilhe o resumo via link</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

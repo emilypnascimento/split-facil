@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resumo — Split Fácil</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="summary">
+  <div class="container">
+
+    <div class="header">
+      <div class="logo">✅</div>
+      <h1 id="summary-title">Carregando...</h1>
+      <p>Veja quanto cada pessoa deve</p>
+    </div>
+
+    <!-- Grand total -->
+    <div class="total-bar">
+      <span>Total geral</span>
+      <span id="grand-total">R$ 0,00</span>
+    </div>
+
+    <!-- Per-person breakdown -->
+    <div id="summary-list"></div>
+
+    <!-- Share -->
+    <div class="card">
+      <p class="card-title">📤 Compartilhar</p>
+      <div class="share-row" style="margin-bottom:10px;">
+        <button id="btn-copy-link" class="btn btn-ghost">
+          🔗 Copiar link
+        </button>
+        <button id="btn-whatsapp" class="btn btn-success">
+          💬 WhatsApp
+        </button>
+      </div>
+      <button id="btn-new-group" class="btn btn-primary">
+        ＋ Novo grupo
+      </button>
+    </div>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
